@@ -80,3 +80,7 @@ O Android só atualiza um app por cima do outro se os dois tiverem a mesma chave
 ## Versões
 
 As mudanças de cada versão estão no [CHANGELOG.md](CHANGELOG.md), e os APKs em [Releases](../../releases).
+
+## Autoria
+
+Projeto de [@dioguit0s](https://github.com/dioguit0s), feito com a ajuda do Claude.
