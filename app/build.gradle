@@ -1,0 +1,17 @@
+plugins { id 'com.android.application' }
+
+// A chave fica fora do Git. Sem assinatura.properties, o Android Studio usa a chave de debug dele.
+def assinatura = new Properties()
+def arquivoAssinatura = rootProject.file('assinatura.properties')
+if (arquivoAssinatura.exists()) arquivoAssinatura.withInputStream { assinatura.load(it) }
+
+android {
+    namespace 'br.pixel.clima'
+    compileSdk 35
+    defaultConfig { applicationId 'br.pixel.clima'; minSdk 26; targetSdk 34; versionCode 3; versionName '1.2' }
+    if (arquivoAssinatura.exists()) {
+        signingConfigs { propria { storeFile rootProject.file(assinatura.arquivo); storePassword assinatura.senha; keyAlias assinatura.apelido; keyPassword assinatura.senha } }
+        buildTypes { debug { signingConfig signingConfigs.propria }; release { signingConfig signingConfigs.propria } }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+}

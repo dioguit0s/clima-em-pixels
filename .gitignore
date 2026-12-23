@@ -1,0 +1,14 @@
+# Chave de assinatura: nunca vai para o repositório
+*.keystore
+*.jks
+assinatura.properties
+
+# Gerados
+build/
+build-manual/
+.gradle/
+.idea/
+*.iml
+local.properties
+*.apk
+*.idsig

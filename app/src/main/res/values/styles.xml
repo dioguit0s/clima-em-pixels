@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app">Clima em pixels</string>
+    <style name="Tela" parent="@android:style/Theme.Material.NoActionBar" />
+    <style name="Letra">
+        <item name="android:layout_width">match_parent</item><item name="android:layout_height">wrap_content</item>
+        <item name="android:fontFamily">sans-serif-medium</item><item name="android:textColor">#FFF8DF</item><item name="android:ellipsize">end</item>
+        <item name="android:shadowColor">#A0000000</item><item name="android:shadowDx">0</item><item name="android:shadowDy">2</item><item name="android:shadowRadius">2</item>
+    </style>
+</resources>
